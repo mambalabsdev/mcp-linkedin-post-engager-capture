@@ -1,0 +1,25 @@
+{
+  "name": "mcp-linkedin-post-engager-capture",
+  "version": "1.4.1",
+  "description": "MCP server for the Mamba Labs LinkedIn Post Tracker actor on Apify. Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date. No request to LinkedIn.",
+  "mcpServers": {
+    "mcp-linkedin-post-engager-capture": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-linkedin-post-engager-capture"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
