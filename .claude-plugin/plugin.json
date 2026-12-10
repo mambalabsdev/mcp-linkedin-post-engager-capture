@@ -1,0 +1,47 @@
+{
+  "name": "mamba-linkedin-post-engager-capture",
+  "displayName": "LinkedIn Post Tracker and Comment Capture",
+  "version": "1.4.1",
+  "description": "Collect the LinkedIn posts a search engine has indexed for profiles and company pages.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/linkedin-post-engager-capture",
+  "repository": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linkedin",
+    "social-selling",
+    "lead-generation",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/linkedin-post-engager-capture",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-linkedin-post-engager-capture": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-linkedin-post-engager-capture@1.4.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
