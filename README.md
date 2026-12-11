@@ -52,6 +52,8 @@ LinkedIn profiles and company pages in, the posts a search engine has indexed fo
 
 A post counts only when its permalink names the source, for example `linkedin.com/posts/stripe_...` for `linkedin.com/company/stripe`. A refused search comes back as a degraded notice, never as "no posts".
 
+Added 2026-12-11: each post row carries `topic_tags` (hiring, funding, product_launch, event, partnership, customer_story, ai, award, milestone, thought_leadership, matched on the excerpt), `author_posts_found`, and `author_last_post_at`.
+
 ## Billing
 
 You are charged per post collected, plus a small actor start fee. Notice rows are free. `posted_since` filters before anything is charged.
