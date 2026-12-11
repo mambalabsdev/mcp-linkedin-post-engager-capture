@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [LinkedIn Post Tracker](https://apify.com/mambalabs/linkedin-post-engager-capture) actor on Apify.
 
+![LinkedIn Post Tracker output sample](docs/screenshots/linkedin-post-engager-capture.png)
+
 Point it at LinkedIn person profiles or company pages. It returns the posts a search engine has indexed for each one, as flat rows: permalink, author, a text excerpt, and the publish date. No request is sent to LinkedIn, and no cookie, account, or credential is used.
 
 **Changed in 1.3.0.** The actor stopped fetching linkedin.com on 2026-10-12. Commenter rows, reaction and comment counts, media, and the inputs `collect_commenters`, `collect_reactors`, `max_engagers_per_post`, and `use_residential_proxy` are gone. Posts now come from search results, so coverage is what the index holds: posts appear days or weeks after publishing, and many never appear. The tool keeps its name, `capture_linkedin_posts_and_commenters`, so existing clients keep working.
