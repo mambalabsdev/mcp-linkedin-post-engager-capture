@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-linkedin-post-engager-capture@1.4.1"
+        "@mambalabsdev/mcp-linkedin-post-engager-capture@1.4.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
